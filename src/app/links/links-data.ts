@@ -32,7 +32,7 @@ export const LINKS: LinkItem[] = [
     title: 'Instagram',
     subtitle: 'Portfolio drops, updates, and stories',
     href:
-      'https://www.instagram.com/artbykaicentid/',
+      'https://www.instagram.com/artbykaicent/',
     icon: Instagram,
     cta: 'Open Instagram',
   },

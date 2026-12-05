@@ -19,7 +19,14 @@ export const Footer = () => {
           <p className="text-sm opacity-70 mt-2">© 2024</p>
         </div>
         <div className="flex gap-4">
-          <a href="#" className="hover:underline">Instagram</a>
+          <a
+            href="https://www.instagram.com/artbykaicent/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:underline"
+          >
+            Instagram
+          </a>
           <a href="#" className="hover:underline">TikTok</a>
         </div>
       </div>
